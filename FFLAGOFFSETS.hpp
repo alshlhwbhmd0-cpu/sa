@@ -1,4 +1,4 @@
-*/ MADE BY AUXE
+///madebyauxe
 
 #include <cstdint>
 #include <string>
