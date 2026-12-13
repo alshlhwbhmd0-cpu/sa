@@ -1,19 +1,4 @@
-#pragma once
-/* =============================================================
-/*                       theo's offsets                         
-/*                  https://offsets.imtheo.lol                  
-/* -------------------------------------------------------------
-/*  Dumped With     : RbxDumperV2                               
-/*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
-/*  Roblox Version  : version-70bb79661b974de9
-/*  Dumper Version  : 2.2.5
-/*  Dumped At       : 23:01 08/12/2026 (GMT)
-/*  Total Offsets   : 394
-/* -------------------------------------------------------------
-/*  Join the discord!                                           
-/*  https://offsets.imtheo.lol/discord                          
-/* =============================================================
-*/
+//auxe
 
 #include <cstdint>
 #include <string>
